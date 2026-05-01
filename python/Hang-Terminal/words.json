@@ -1,0 +1,5 @@
+{
+  "animals": ["tiger", "elephant", "giraffe"],
+  "programming": ["python", "variable", "function"],
+  "movies": ["inception", "avatar", "gladiator"]
+}
